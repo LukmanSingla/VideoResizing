@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+output_scaled/
+output_video_frames/
+.DS_Store
